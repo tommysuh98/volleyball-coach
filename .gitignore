@@ -1,0 +1,26 @@
+# Env files
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/*.egg-info/
+
+# Reference video keypoint data / uploads (large, local-only for personal use)
+data/uploads/
+data/reference/*.mp4
+data/reference/*.mov
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
